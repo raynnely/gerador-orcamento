@@ -55,6 +55,15 @@ EMPRESAS = {
         "email": "jonatanjrr@hotmail.com",
         "logo": "j_midia.png",
     },
+    "MG Pinturas": {
+        "nome": "MG Pinturas",
+        "cnpj": "69.760.370/0001-23",
+        "telefone": "(84) 99848-2455",
+        "endereco": "Rua Flores Sorriso de Maria, 30 - Santa Delmira",
+        "cidade": "Mossoró/RN",
+        "email": "mg.servicosltda@hotmail.com",
+        "logo": "MG_Pinturas_logo.png",
+    },
 
     "MG Serviços": {
         "nome": "MG Serviços",
